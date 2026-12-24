@@ -4,8 +4,27 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Vaibhav Chandra; python, go, java"></picture>
 
-<!-- commit widget: DEMO options in preview-v5.html; Option A snippet below, enable only after snake Action first run -->
-<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x64vbhv/x64vbhv/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/x64vbhv/x64vbhv/output/github-snake.svg" width="100%" alt="contribution graph snake"></picture> -->
+### commit history - DEMO, pick A, B or C
+
+only one goes live. A is a mock below (real snake appears after the GitHub Action runs once in this repo). B and C are live third-party images for x64vbhv.
+
+**Option A - contribution snake (recommended, mock)**
+
+self-hosted in own repo, regenerated every 6 hours, orange snake + green grid, no third-party server to break.
+
+<img src="assets/snake-mock.svg" width="100%" alt="Option A mock: contribution snake eating the commit graph">
+
+**Option B - activity graph (live)**
+
+last 31 days line graph, live per view. risk: third-party host, has moved hosts before, can break silently.
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=x64vbhv&bg_color=0d1117&color=e6edf3&line=3fb950&point=f0883e&area=true&hide_border=true&custom_title=commit%20history" width="100%" alt="Option B: live activity graph for x64vbhv">
+
+**Option C - stats + streak (live)**
+
+generic cards every profile has, third-party rate limits, dilutes the custom theme.
+
+<img src="https://github-readme-stats.vercel.app/api?username=x64vbhv&show_icons=true&bg_color=0d1117&title_color=f0883e&text_color=e6edf3&icon_color=3fb950&hide_border=true" width="49.5%" alt="Option C: GitHub stats for x64vbhv"><img src="https://streak-stats.demolab.com?user=x64vbhv&background=0d1117&ring=f0883e&fire=f0883e&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=9aa7b4&hide_border=true" width="49.5%" alt="Option C: contribution streak for x64vbhv">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg"><img src="assets/upstream-light.svg" width="49.5%" alt="Upstream: small fixes, properly reproduced, tests included"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg"><img src="assets/how-light.svg" width="49.5%" alt="How I work: reproduce first, mechanism over vibes"></picture>
 
